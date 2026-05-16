@@ -1,8 +1,8 @@
-# RV-Sparse Coding Challenge — Sparse Matrix-Vector Multiply
+# RV-Sparse Coding Challenge - Sparse Matrix-Vector Multiply
 
 ## Overview
 
-Implementation of `sparse_multiply` — a function that converts a dense row-major
+Implementation of `sparse_multiply` - a function that converts a dense row-major
 matrix to **Compressed Sparse Row (CSR)** format and performs a sparse
 matrix-vector product (**SpMV**), all without any dynamic memory allocation.
 
@@ -60,10 +60,7 @@ All tests passed! (100/100 iterations passed)
 ## Repository
 
 This solution is part of the
-[rv-sparse](https://github.com/abhayrajjais01/rv-sparse) project —
+[rv-sparse](https://github.com/abhayrajjais01/rv-sparse) project -
 an open-source RISC-V Vector accelerated sparse linear algebra library
 developed under the LFX Mentorship program (Summer 2026).
 
-## Author
-
-Abhay Raj Jaiswal
